@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-06",
   "fuente": "mindicador.cl (datos del Banco Central de Chile)",
   "periodos": {
     "2026-08": {
@@ -27,8 +27,8 @@
       "UTM": 72440
     },
     "2026-12": {
-      "UF": 41474.35,
-      "UF_fecha": "2026-12-05",
+      "UF": 41481.24,
+      "UF_fecha": "2026-12-06",
       "UF_provisoria": true,
       "UTM": 72802
     }
