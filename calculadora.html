@@ -40,6 +40,11 @@ a{color:inherit}
 .top h1{flex:1 1 380px;margin:0;font-family:Spectral,Georgia,serif;font-weight:500;font-size:clamp(24px,3.2vw,34px);line-height:1.15;text-align:right}
 .top h1 small{display:block;font-family:Figtree,sans-serif;font-size:14px;color:#C9D3E2;font-weight:400;margin-top:4px}
 @media (max-width:760px){.top h1{text-align:left}}
+.back{background:#08203F;border-bottom:1px solid #1B3A66}
+.back .in{max-width:1180px;margin:0 auto;padding:9px 20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13.5px}
+.back a{color:#F4F6FA;text-decoration:none;font-weight:600}
+.back a:hover{color:#D9A952}
+@media (max-width:520px){.cta a{width:100%}}
 
 .wrap{max-width:1180px;margin:0 auto;padding:24px 20px 48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,470px);gap:24px;align-items:start}
 @media (max-width:960px){.wrap{grid-template-columns:minmax(0,1fr)}}
@@ -116,7 +121,7 @@ tr.tot td{border-top:1px solid var(--line);font-weight:700;padding-top:7px}
 .cta{background:#0B2850;color:#F4F6FA;border-color:#0B2850}
 .cta p{color:#C9D3E2;font-size:14.5px;margin:0 0 14px;max-width:60ch}
 .cta .btns{display:flex;gap:10px;flex-wrap:wrap}
-.cta a{display:inline-block;text-decoration:none;font-weight:600;padding:10px 16px;border-radius:7px;background:var(--gold);color:#0B2850}
+.cta a{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:600;padding:11px 20px;border-radius:7px;background:var(--gold);color:#0B2850;min-width:210px;text-align:center}
 .cta a.alt{background:transparent;color:#F4F6FA;border:1px solid #4A6488}
 .legal{max-width:1180px;margin:0 auto;padding:0 20px 40px;font-size:12.5px;color:var(--muted)}
 
@@ -132,6 +137,7 @@ tr.tot td{border-top:1px solid var(--line);font-weight:700;padding-top:7px}
 </style>
 </head>
 <body>
+<nav class="back no-print" aria-label="Navegación"><div class="in"><a href="index.html">← Volver al sitio de Let Global</a><a href="index.html#contacto">Contacto</a></div></nav>
 <div class="top">
   <div class="in">
     <a class="brand" href="index.html" aria-label="Let Global, volver al inicio">
@@ -275,8 +281,9 @@ tr.tot td{border-top:1px solid var(--line);font-weight:700;padding-top:7px}
     <h2>¿Quieres que llevemos tus remuneraciones?</h2>
     <p>En Let Global preparamos liquidaciones, Previred, Libro de Remuneraciones Electrónico y la revisión tributaria de tus pagos mes a mes.</p>
     <div class="btns">
-      <a href="mailto:letglobalauditoresspa@gmail.com?subject=Consulta%20remuneraciones">Escribir por correo</a>
+      <a href="index.html#contacto">Conversemos</a>
       <a class="alt" href="https://wa.me/56988072630" target="_blank" rel="noopener">Hablar por WhatsApp</a>
+      <a class="alt" href="index.html">Volver al sitio</a>
     </div>
   </section>
 </div>
