@@ -3,64 +3,99 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Let Global Auditores Consultores SpA | Auditoría, tributación y contabilidad</title>
-<meta name="description" content="Auditoría tributaria, contabilidad, remuneraciones, estados financieros e IFRS para pymes y empresas en Chile. Quilpué, Región de Valparaíso.">
+<title>Let Global Auditores Consultores SpA | Gerencia contable, tributaria y financiera</title>
+<meta name="description" content="Gerencia contable, tributaria y financiera externa para pymes y empresas en todo Chile: contabilidad, remuneraciones, impuestos y auditoría tributaria. Quilpué, Región de Valparaíso.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'><circle cx='22' cy='22' r='19' fill='%230B2850' stroke='%23D9A952' stroke-width='3'/><ellipse cx='22' cy='22' rx='8' ry='19' fill='none' stroke='%23D9A952' stroke-width='2'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,600;1,500&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --navy:#0B2850;--gold:#D9A952;--bg:#F2F4F7;--paper:#FFFFFF;--ink:#0B2850;--muted:#56657A;--line:#D8DEE7;
+  --cream:#FBF5E8;--label:#7A5A12;--dark-card:#0B2850;
   box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#061426;--paper:#0D213D;--ink:#E8EDF5;--muted:#9DAEC6;--line:#22395A}}
-:root[data-theme="dark"]{--bg:#061426;--paper:#0D213D;--ink:#E8EDF5;--muted:#9DAEC6;--line:#22395A}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#061426;--paper:#0D213D;--ink:#E8EDF5;--muted:#9DAEC6;--line:#22395A;--cream:#12294A;--label:#D9A952;--dark-card:#14396F}}
+:root[data-theme="dark"]{--bg:#061426;--paper:#0D213D;--ink:#E8EDF5;--muted:#9DAEC6;--line:#22395A;--cream:#12294A;--label:#D9A952;--dark-card:#14396F}
 html{scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 *,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .in{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:Sora,Inter,system-ui,sans-serif}
 
 /* Nav */
 .nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:#0B2850;color:#F4F6FA;border-bottom:1px solid #1D3E6C}
 .nav .in{display:flex;align-items:center;gap:20px;height:64px}
 .brand{display:flex;gap:10px;align-items:center;text-decoration:none;color:inherit;margin-right:auto}
-.brand b{font-family:Spectral,Georgia,serif;font-weight:600;font-size:18px;line-height:1.1;display:block}
-.brand span{font-size:12px;color:#C9D3E2;display:block}
-.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:15px}
+.brand b{font-family:Sora,Inter,sans-serif;font-weight:600;font-size:17px;line-height:1.1;display:block}
+.brand span{font-size:11.5px;color:#C9D3E2;display:block;letter-spacing:.04em}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:14.5px}
 .nav ul a{text-decoration:none;color:#DCE3EE}
 .nav ul a:hover{color:#fff}
-.nav .wa{background:var(--gold);color:#0B2850;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:7px;font-size:14.5px;white-space:nowrap}
-@media (max-width:820px){.nav ul{display:none}}
+.nav .wa{background:var(--gold);color:#0B2850;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:7px;font-size:14px;white-space:nowrap}
+@media (max-width:980px){.nav ul{display:none}}
 
 /* Hero */
 .hero{background:#0B2850;color:#F4F6FA;position:relative;overflow:hidden;border-bottom:3px solid var(--gold)}
-.hero .in{position:relative;padding-top:clamp(56px,9vw,110px);padding-bottom:clamp(56px,9vw,110px)}
+.hero .in{position:relative;padding-top:clamp(52px,8vw,100px);padding-bottom:clamp(52px,8vw,100px)}
 .hero svg.globe{position:absolute;right:-120px;top:50%;transform:translateY(-50%);width:min(620px,80vw);height:auto;opacity:.9;pointer-events:none}
-.hero h1{font-family:Spectral,Georgia,serif;font-weight:500;font-size:clamp(34px,5.4vw,60px);line-height:1.08;margin:0;max-width:15ch;position:relative}
-.hero p{font-size:clamp(17px,1.8vw,19px);color:#C9D3E2;max-width:52ch;margin:22px 0 0;position:relative}
+.hero h1{font-weight:600;font-size:clamp(30px,4.4vw,52px);line-height:1.15;margin:0;max-width:21ch;position:relative}
+.hero p{font-size:clamp(16.5px,1.7vw,19px);color:#C9D3E2;max-width:56ch;margin:22px 0 0;position:relative}
 .hero .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px;position:relative}
 .btn{display:inline-block;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px;background:var(--gold);color:#0B2850}
 .btn.alt{background:transparent;color:#F4F6FA;border:1px solid #4A6488}
-.hero .sign{margin-top:44px;font-size:14px;color:#AFBCD0;position:relative}
-.hero .sign strong{color:#F4F6FA;font-weight:600}
+.btn.navy{background:#0B2850;color:#fff}
+.btn.line{background:transparent;color:var(--ink);border:1px solid var(--line)}
 
-section{padding:clamp(56px,8vw,96px) 0}
-h2{font-family:Spectral,Georgia,serif;font-weight:600;font-size:clamp(28px,3.4vw,38px);line-height:1.15;margin:0 0 12px}
-.lead{color:var(--muted);max-width:60ch;margin:0 0 34px;font-size:17px}
+section{padding:clamp(48px,7vw,84px) 0}
+h2{font-weight:600;font-size:clamp(25px,3vw,34px);line-height:1.2;margin:0 0 12px;letter-spacing:-.01em}
+.lead{color:var(--muted);max-width:62ch;margin:0 0 32px;font-size:17px}
+.eyebrow{display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--label);margin:0 0 10px}
 
-/* Servicios */
-.serv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
-.serv article{padding:24px 28px 26px 0;border-bottom:1px solid var(--line)}
-.serv article:nth-child(even){padding-left:28px;border-left:1px solid var(--line)}
-.serv h3{font-family:Spectral,Georgia,serif;font-size:21px;font-weight:600;margin:0 0 6px}
-.serv p{margin:0;color:var(--muted);font-size:15.5px;max-width:52ch}
-@media (max-width:760px){.serv{grid-template-columns:minmax(0,1fr)}.serv article:nth-child(even){padding-left:0;border-left:0}}
-.rubros{margin-top:28px;font-size:15px;color:var(--muted)}
-.rubros strong{color:var(--ink)}
+/* Primer paso */
+.first{padding-bottom:0}
+.step1{background:var(--cream);border:1.5px solid var(--gold);border-radius:12px;padding:clamp(24px,4vw,36px)}
+.step1 h2{font-size:clamp(23px,2.8vw,30px);margin:0 0 10px}
+.step1 p{margin:0;max-width:78ch;color:var(--ink)}
+.step1 .btn{margin-top:22px}
+
+/* Por qué */
+.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 36px}
+.why article{border-top:1.5px solid var(--ink);padding-top:12px}
+.why h3{font-size:16px;font-weight:600;margin:0 0 4px}
+.why p{margin:0;color:var(--muted);font-size:15.5px}
+@media (max-width:760px){.why{grid-template-columns:minmax(0,1fr)}}
+
+/* Planes */
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.plan{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:26px 24px}
+.plan h3{font-size:21px;font-weight:600;margin:0 0 6px}
+.plan .sub{color:var(--muted);font-size:15px;margin:0 0 16px}
+.plan ul{margin:0;padding-left:20px;font-size:15.5px}
+.plan li{margin:7px 0}
+.plan ul ul{margin:4px 0 2px;list-style:circle;font-size:14.5px}
+.plan.top{background:var(--dark-card);border-color:var(--dark-card);color:#F4F6FA}
+.plan.top .sub{color:#C9D3E2}
+.plan.top li::marker{color:var(--gold)}
+.plans-note{margin:26px 0 0;color:var(--muted);max-width:70ch}
+.plans-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+@media (max-width:900px){.plans{grid-template-columns:minmax(0,1fr)}}
+
+/* Servicios especializados */
+.spec{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px;border-top:1px solid var(--line)}
+.spec li{padding:14px 0 14px 26px;border-bottom:1px solid var(--line);position:relative}
+.spec li::before{content:"";position:absolute;left:0;top:26px;width:14px;height:2px;background:var(--gold)}
+@media (max-width:760px){.spec{grid-template-columns:minmax(0,1fr)}}
+
+/* Cómo empezamos */
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.how .n{font-family:Sora,Inter,sans-serif;font-weight:700;font-size:30px;color:var(--label);line-height:1}
+.how h3{font-size:16.5px;font-weight:600;margin:10px 0 4px}
+.how p{margin:0;color:var(--muted);font-size:15.5px}
+@media (max-width:760px){.how{grid-template-columns:minmax(0,1fr)}}
 
 /* Calculadora band */
 .calc{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -70,22 +105,12 @@ h2{font-family:Spectral,Georgia,serif;font-weight:600;font-size:clamp(28px,3.4vw
 .calc li{margin:5px 0}
 .slip{border:1px solid var(--line);border-radius:10px;padding:22px 24px;background:var(--bg);font-variant-numeric:tabular-nums}
 .slip .k{font-size:13.5px;color:var(--muted)}
-.slip .v{font-family:Spectral,Georgia,serif;font-size:38px;font-weight:600;line-height:1.1;margin:2px 0 14px}
+.slip .v{font-family:Sora,Inter,sans-serif;font-size:34px;font-weight:600;line-height:1.1;margin:2px 0 14px}
 .slip table{width:100%;border-collapse:collapse;font-size:14.5px}
 .slip td{padding:5px 0;border-top:1px dashed var(--line)}
 .slip td:last-child{text-align:right}
 .slip .bar{display:flex;height:12px;border-radius:3px;overflow:hidden;margin-top:14px}
 .slip .bar i{display:block}
-.btn.navy{background:#0B2850;color:#fff}
-
-/* Quién */
-.who{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:48px;align-items:start}
-@media (max-width:860px){.who{grid-template-columns:minmax(0,1fr);gap:20px}}
-.who h3{font-family:Spectral,Georgia,serif;font-size:26px;font-weight:600;margin:0}
-.who .role{color:var(--muted);margin:2px 0 0}
-.cred{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.cred li{padding:12px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:10px 1fr;gap:14px;align-items:baseline}
-.cred li::before{content:"";width:8px;height:8px;border:1.5px solid var(--gold);border-radius:50%;transform:translateY(-1px)}
 
 /* Contacto */
 .contact{background:#0B2850;color:#F4F6FA}
@@ -109,12 +134,13 @@ footer{padding:26px 0 34px;font-size:13.5px;color:var(--muted)}
         <ellipse cx="22" cy="22" rx="8" ry="19" fill="none" stroke="#D9A952" stroke-width="1.3"/>
         <path d="M3.5 16h37M3.5 28h37M22 3v38" stroke="#D9A952" stroke-width="1.1" fill="none"/>
       </svg>
-      <div><b>Let Global</b><span>Auditores Consultores SpA</span></div>
+      <div><b>Let Global</b><span>AUDITORES CONSULTORES SPA</span></div>
     </a>
     <ul>
+      <li><a href="#primer-paso">Primer paso</a></li>
+      <li><a href="#planes">Planes</a></li>
       <li><a href="#servicios">Servicios</a></li>
       <li><a href="calculadora.html">Calculadora de sueldos</a></li>
-      <li><a href="#quien">Quién te atiende</a></li>
       <li><a href="#contacto">Contacto</a></li>
     </ul>
     <a class="wa" href="https://wa.me/56988072630" target="_blank" rel="noopener">WhatsApp</a>
@@ -130,32 +156,116 @@ footer{padding:26px 0 34px;font-size:13.5px;color:var(--muted)}
     <path d="M200 10v380" stroke-width="1" opacity=".35"/>
   </svg>
   <div class="in">
-    <h1>Contabilidad e impuestos en orden, revisados por una auditora tributaria.</h1>
-    <p>Asesoría contable, tributaria y laboral para pymes y empresas en todo Chile, desde Quilpué, Región de Valparaíso.</p>
+    <h1>Tu gerencia contable, tributaria y financiera, con un equipo experto a tu lado.</h1>
+    <p>Externaliza la contabilidad, remuneraciones, impuestos y gestión financiera de tu empresa, sin el costo de un departamento interno y con un equipo profesional.</p>
     <div class="btns">
-      <a class="btn" href="https://wa.me/56988072630?text=Hola%2C%20quiero%20agendar%20una%20reuni%C3%B3n%20con%20Let%20Global" target="_blank" rel="noopener">Agendar una reunión</a>
-      <a class="btn alt" href="calculadora.html">Calcular un sueldo</a>
+      <a class="btn" href="#contacto">Pide tu Auditoría Tributaria Simple</a>
+      <a class="btn alt" href="#planes">Ver planes</a>
     </div>
-    <p class="sign"><strong>Ximena Soto Reboledo</strong>, Socia Fundadora. Contadora Auditora, Magíster en Tributación y Perito Tributario.</p>
   </div>
 </header>
 
 <main>
-  <section id="servicios">
+  <section class="first" id="primer-paso">
     <div class="in">
-      <h2>Servicios</h2>
-      <p class="lead">Trabajamos con la Ley sobre Impuesto a la Renta, la Ley de IVA, el Código Tributario y el Código del Trabajo como base de cada revisión.</p>
-      <div class="serv">
-        <article><h3>Auditoría y revisión tributaria</h3><p>Revisión de declaraciones anuales y mensuales, régimen tributario, capital propio y registros empresariales, con informe de hallazgos y correcciones.</p></article>
-        <article><h3>Contabilidad y declaraciones</h3><p>Contabilidad mensual, F29, Operación Renta, declaraciones juradas y rectificatorias ante el SII.</p></article>
-        <article><h3>Remuneraciones</h3><p>Liquidaciones de sueldo, cotizaciones en Previred, Libro de Remuneraciones Electrónico y revisión de contratos y anexos.</p></article>
-        <article><h3>Estados financieros e IFRS</h3><p>Preparación de estados financieros y convergencia a normas IFRS para entidades que lo necesitan o lo exigen sus financistas.</p></article>
-        <article><h3>Reorganizaciones y término de giro</h3><p>Fusiones, divisiones, modificaciones societarias y término de giro con análisis de la carga tributaria de los socios.</p></article>
-        <article><h3>Evaluación financiera de arrendatarios</h3><p>Informes de capacidad de pago de postulantes a arriendo en base a sus antecedentes tributarios, para corredoras y propietarios.</p></article>
-        <article><h3>Peritajes tributarios</h3><p>Peritajes en causas tributarias y contables ante tribunales de La Serena, Coquimbo, Valparaíso y Santiago.</p></article>
-        <article><h3>Diagnósticos de sostenibilidad</h3><p>Diagnósticos ESG para empresas que comienzan a medir y reportar su gestión ambiental, social y de gobierno corporativo.</p></article>
+      <div class="step1">
+        <span class="eyebrow">Tu primer paso</span>
+        <h2>Auditoría Tributaria Simple</h2>
+        <p>Revisamos la situación tributaria de tu empresa: régimen tributario, F29 y F22, remanentes de IVA, PPM y contingencias ante el SII. Te entregamos un informe claro con hallazgos, riesgos y oportunidades de ahorro, para que decidas con información.</p>
+        <a class="btn navy" href="#contacto">Quiero mi auditoría</a>
       </div>
-      <p class="rubros"><strong>Experiencia en:</strong> construcción, inmobiliarias, servicios, retail, transporte, minería, sector hospitalario e instituciones sin fines de lucro.</p>
+    </div>
+  </section>
+
+  <section id="porque">
+    <div class="in">
+      <h2>¿Por qué Let Global?</h2>
+      <div class="why" style="margin-top:28px">
+        <article><h3>Equipo multidisciplinario</h3><p>Contadores auditores y colaboradores del área legal tributaria.</p></article>
+        <article><h3>Especialización tributaria</h3><p>Dirección con Magíster en Tributación y experiencia pericial: lo tributario es el núcleo, no un servicio más.</p></article>
+        <article><h3>Prevención ante el SII</h3><p>Revisamos cada declaración antes de presentarla para evitar multas, giros y observaciones.</p></article>
+        <article><h3>Procesos automatizados</h3><p>Automatizamos declaraciones y tareas repetitivas para dedicar el tiempo al análisis.</p></article>
+        <article><h3>Más de 25 años de experiencia</h3><p>Construcción, inmobiliaria, servicios, retail, transporte, minería, salud y organizaciones sin fines de lucro.</p></article>
+        <article><h3>Cerca y en todo Chile</h3><p>Presencia en la Región de Valparaíso, con atención presencial y remota a todo el país.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="planes" style="padding-top:0">
+    <div class="in">
+      <span class="eyebrow">Acompañamiento mensual</span>
+      <h2>Planes a la medida de tu empresa</h2>
+      <p class="lead">Cada plan incluye al anterior. Después de tu Auditoría Tributaria Simple te recomendamos el que mejor se ajusta a tu empresa.</p>
+      <div class="plans">
+        <article class="plan">
+          <h3>Esencial</h3>
+          <p class="sub">Tu cumplimiento tributario y laboral al día.</p>
+          <ul>
+            <li>Contabilidad mensual</li>
+            <li>IVA y Formulario 29</li>
+            <li>Remuneraciones y liquidaciones</li>
+            <li>Imposiciones en Previred</li>
+            <li>Cumplimiento con la DT:
+              <ul>
+                <li>Libro de Remuneraciones Electrónico (LRE)</li>
+                <li>Informar contratos, anexos y finiquitos</li>
+              </ul>
+            </li>
+          </ul>
+        </article>
+        <article class="plan">
+          <h3>Gestión</h3>
+          <p class="sub">Todo lo Esencial, más la administración.</p>
+          <ul>
+            <li>Nómina de pago de remuneraciones lista para el banco</li>
+            <li>Nómina de pago a proveedores</li>
+            <li>Flujo de caja</li>
+            <li>Reporte mensual de indicadores</li>
+          </ul>
+        </article>
+        <article class="plan top">
+          <h3>CFO Tributario</h3>
+          <p class="sub">Todo lo de Gestión, más dirección financiera y tributaria.</p>
+          <ul>
+            <li>Reuniones con el equipo según tu solicitud</li>
+            <li>Planificación tributaria anual</li>
+            <li>Operación Renta y declaraciones juradas</li>
+            <li>Presupuesto y control de gestión</li>
+          </ul>
+        </article>
+      </div>
+      <div class="plans-cta">
+        <a class="btn navy" href="#contacto">Conversemos sobre tu plan</a>
+        <a class="btn line" href="Brochure-Let-Global.pdf" target="_blank" rel="noopener">Descargar brochure (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios" style="padding-top:0">
+    <div class="in">
+      <h2>Servicios especializados</h2>
+      <p class="lead">Trabajamos con la Ley sobre Impuesto a la Renta, la Ley de IVA, el Código Tributario y el Código del Trabajo como base de cada revisión.</p>
+      <ul class="spec">
+        <li>Auditoría tributaria integral</li>
+        <li>Devolución de IVA por activo fijo (art. 27 bis)</li>
+        <li>Reorganizaciones empresariales y término de giro</li>
+        <li>Estados financieros y convergencia a IFRS</li>
+        <li>Rectificatorias y respuesta a requerimientos del SII</li>
+        <li>Informes de capacidad de pago de arrendatarios para corredores de propiedades</li>
+        <li>Constitución de sociedades e inicio de actividades</li>
+        <li>Asesoría legal tributaria con abogados colaboradores</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="como" style="padding-top:0">
+    <div class="in">
+      <h2>Cómo empezamos</h2>
+      <div class="how" style="margin-top:28px">
+        <div><div class="n">01</div><h3>Auditoría Tributaria Simple</h3><p>Revisamos tu situación y te entregamos un informe con hallazgos.</p></div>
+        <div><div class="n">02</div><h3>Propuesta a medida</h3><p>Te recomendamos el plan y los servicios que tu empresa necesita.</p></div>
+        <div><div class="n">03</div><h3>Acompañamiento continuo</h3><p>Nos hacemos cargo cada mes y te mantenemos informado.</p></div>
+      </div>
     </div>
   </section>
 
@@ -183,28 +293,11 @@ footer{padding:26px 0 34px;font-size:13.5px;color:var(--muted)}
     </div>
   </section>
 
-  <section id="quien">
-    <div class="in who">
-      <div>
-        <h2>Quién te atiende</h2>
-        <h3>Ximena Soto Reboledo</h3>
-        <p class="role">Socia Fundadora de Let Global Auditores Consultores SpA</p>
-      </div>
-      <ul class="cred">
-        <li>Más de 25 años de experiencia en administración, contabilidad y tributación de empresas.</li>
-        <li>Contadora Auditora, Universidad Andrés Bello. Registro N° 35011-6 del Colegio de Contadores de Chile A.G.</li>
-        <li>Magíster en Tributación, Universidad Andrés Bello.</li>
-        <li>Magíster en Auditoría y Normas IFRS, Universidad Bernardo O'Higgins (en curso).</li>
-        <li>Perito Tributario en La Serena, Coquimbo, Valparaíso y Santiago.</li>
-        <li>Docente del área tributaria en UNAB, DUOC UC y el Diplomado en Impuestos de la UBO.</li>
-      </ul>
-    </div>
-  </section>
 
   <section class="contact" id="contacto">
     <div class="in">
       <h2>Conversemos</h2>
-      <p class="lead">Cuéntanos qué necesitas y te respondemos con una propuesta de trabajo.</p>
+      <p class="lead">Cuéntanos qué necesitas. Partimos con tu Auditoría Tributaria Simple y te respondemos con una propuesta de trabajo a medida.</p>
       <div class="cgrid">
         <a href="https://wa.me/56988072630" target="_blank" rel="noopener"><small>WhatsApp</small><strong>+56 9 8807 2630</strong></a>
         <a href="mailto:letglobalauditoresspa@gmail.com"><small>Correo</small><strong>letglobalauditoresspa@gmail.com</strong></a>
